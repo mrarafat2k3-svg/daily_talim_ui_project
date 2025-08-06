@@ -1,0 +1,4 @@
+sudo mkdir -p /media/arafat/All_Ok
+
+sudo mount -t ntfs-3g -o remove_hiberfile /dev/nvme0n1p5 /media/arafat/All_Ok
+
